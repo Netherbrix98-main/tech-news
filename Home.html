@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Tech News</title>
+    <style>
+      h1 {
+        font-size: 70px;
+        font-family: sans-serif;
+        color: gray;
+        font-weight: 350;
+        text-align: center;
+      }
+      h2 {
+        font-size: 30px;
+        font-family: sans-serif;
+        text-align: center;
+      }
+      h3 {
+        font-size: 25px;
+        font-family: sans-serif;
+        text-align: center;
+      }
+      nav {
+        text-align: center;
+      }
+      nav a {
+        
+        /* Primitive adjustment rules */
+        text-decoration: none;
+        border-color: gray;
+        border-style: dashed;
+        border-width: 1px;
+        color: #2394eb;
+  
+        /* Sizing rules */
+        display: inline-block;
+        padding: 10px 20px;
+  
+        /* Smooth transition for the hover effect */
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+      nav a:hover {
+        background-color: #2394eb;
+        color: white; /* Changes text to white so it's readable against the blue background */
+      }
+      footer {
+        background-color: #34baeb;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Tech News</h1>
+    </header>
+    <nav style="margin-top: -45px">
+      <a href="Home.html" style="border-color: black; border-style: solid;">Home</a>
+      <a href="Archive.html">Archive</a>
+    </nav>
+    <hr style="margin-top: 10px;">
+    <main>
+      <h2>Latest News</h2>
+      <!-- News article from here down -->
+      <h3>Notch Apps Are More Than You Think</h3>
+      <p style="padding-left: 250px; padding-right: 250px;">
+        When Apple released the iPhone 14, it introduced the Dynamic Island: an animated digital pill around the camera. So far, they haven't released anything similar for the Mac, with the exception of the new <a href="https://www.apple.com/macbook-pro/proled-xdr-display/">MacBook Pro with PROLED XDR Display</a>, set for release on November 6, 2026. Pricing starts at USD $2,899, with the most advanced option costing USD $14,549. This is a <em>lot</em> for a laptop.<br>
+        This new MacBook Pro <i>will</i> have a Dynamic Island, functioning like the one on the iPhone, but it will be exclusive to this roughly three-thousand dollar laptop. For other devices, this meant that the camera was left inside a black hardware 'notch', which was boring and served no purpose except to camouflage the camera.<br>
+        Some developers saw the opportunity and built notch apps. These apps don't work like normal apps, their content is hidden most of the time...no prizes for guessing where. When a user clicks behind the notch, it spills out to reveal a multitude of interactive widgets and decorations, where previously there was only black space and the menu bar.
+      </p>
+      <div style="padding-left: 250px; padding-right: 250px;">
+        <div style="display: flex; gap: 20px;">
+          <div style="text-align: center;">
+            <img src="images/sapphire-idle.png" alt="Sapphire Notch App Idle Position" style="display: block; max-width: 100%;">
+            <p style="margin: 5px 0 0 0;">Sapphire notch app quietly keeping time in the notch</p>
+          </div>
+          <div style="text-align: center;">
+            <img src="images/sapphire-open.png" alt="Sapphire Open Position" style="display: block; max-width: 100%">
+            <p style="margin: 5px 0 0 0;">One click opens a whole palette of tools</p>
+          </div>
+        </div>
+      </div>
+      <p style="padding-left: 250px; padding-right: 250px;">
+        There are plenty of notch apps out there; a quick web search for 'dynamic notch apps macOS' brings up loads of results. For free apps, Notchy used to be the best. It did everything you'd otherwise need multiple apps to cover, and was purely donation supported. Sadly, that time has gone and Notchy has since become a paid app. After that happened, I did more searching and found Sapphire, pictured above. It's mostly free, only escalating into (pretty expensive) paid tiers once you start wanting AI. I don't, at least not in the notch, so I get by on the free tier.<br>
+        Notchy and Sapphire are quite similar, with a few important differences.<br>
+        Firstly, Notchy is based a lot around using the notch as your all-in-one hub for pretty much everything. You can use a calendar, set timers, and everything is interactive. Sapphire is more oriented around having the notch there for quick references, not much for doing stuff. <em>That</em> is hidden in the Settings, which aren't in the notch.<br>
+        Sapphire is a lot more fluid, emphasising the sleek toolbar rather than functionality. Don't get me wrong: Sapphire can be productive. It lets you customise the toolbar, and has plenty of useful ways to lighten the load. Notchy is purely about having an ever-increasing number of things in the notch, and I found my popup quickly becoming overloaded with 'fencing'. This means that there were so many things competing for space that the edges of buttons, text, even entire elements can disappear from the screen. There was a funny instance where the Start Timer button completely vanished and I had to play around with the settings and make it look genuinely ugly with empty space to make it fit.<br>
+        <br>
+        The other major feature that both support is Face Unlock. This is not to be confused with Apple's own Face ID, as MacBooks simply don't have the depth sensors the make Apple's Face ID secure. Botch Notchy and Sapphire have their own versions of Face Unlock, a less secure model that uses on-device machine learning to reject static pictures and do the best a webcam can do for Face Unlock. Another app that does this is Glance, but it's not a full notch app and can conflict with notch apps if you have one installed.<br>
+        <br>
+        <b>Conclusion:</b> If you're looking for a notch app that is an all-in-one toolkit for the notch, choose Notchy.<br>
+        If style is more your thing (as it is mine), Sapphire might be the better option.<br>
+        There's plenty more features in both of these apps, check their official websites linked below.<br>
+        <br>
+        Thanks for reading!<br>
+        <br>
+        <b>Sources:</b> <a href="notchy.dev">Notchy</a>, <a href="sapphire-app.tech">Sapphire</a>, <a href="https://www.apple.com/macbook-pro/proled-xdr-display/">Apple: MacBook Pro PROLED XDR</a>, <a href="https://www.tryglance.app/">Glance</a><br>
+        <br>
+        This is my first article and I'm unsure of how often I'll be publishing.
+      <!-- Content -->
+      <hr>
+      <p>Looking for more? See the full archive <a href="Archive.html">here</a>.</p>
+      <p>
+        <b style="color: red; text-align: center;">THIS IS AN INCOMPLETE WEBSITE</b>
+      </p>
+    </main>
+    <footer>
+      <p style="text-align: center;">&copy;2026 Tech News</p>
+      <img src="images/footer-banner.jpeg" alt="Futuristic wavy banner image" style="max-width: 100%;">
+    </footer>
+  </body>
+</html>
