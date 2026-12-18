@@ -1,0 +1,43 @@
+h1 {
+    font-size: 70px;
+    font-family: sans-serif;
+    color: gray;
+    font-weight: 350;
+    text-align: center;
+}
+h2 {
+    font-size: 30px;
+    font-family: sans-serif;
+    text-align: center;
+}
+h3 {
+    font-size: 25px;
+    font-family: sans-serif;
+    text-align: center;
+}
+nav {
+    text-align: center;
+}
+nav a {
+        
+    /* Primitive adjustment rules */
+    text-decoration: none;
+    border-color: gray;
+    border-style: dashed;
+    border-width: 1px;
+    color: #2394eb;
+  
+    /* Sizing rules */
+    display: inline-block;
+    padding: 10px 20px;
+  
+    /* Smooth transition for the hover effect */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+nav a:hover {
+    background-color: #2394eb;
+    color: white; /* Changes text to white so it's readable against the blue background */
+}
+footer {
+    background-color: #34baeb;
+}
